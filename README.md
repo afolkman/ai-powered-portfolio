@@ -126,7 +126,7 @@ Use short, descriptive branch names that include the type of work and Jira Issue
 Recommended format:
 
 ```text
-<type>/<JIRA-KEY>_<scope><short-description>
+<type>/<JIRA-KEY>_<short-description>
 ```
 
 Examples:
