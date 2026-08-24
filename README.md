@@ -121,27 +121,29 @@ chore(repo): consolidate .gitignore files to root level
 
 ## Branch Naming Convention
 
-Use short, descriptive branch names that include the type of work and scope.
+Use short, descriptive branch names that include the type of work and Jira Issue Key.
 
 Recommended format:
 
 ```text
-<type>/<scope>-<short-description>
+<type>/<JIRA-KEY>_<scope><short-description>
 ```
 
 Examples:
 
 ```text
-feat/frontend-chat-ui
-fix/backend-cors-preflight
-docs/repo-readme-updates
-refactor/api-error-handling
-chore/ci-workflow-cleanup
+feat/AIPORT-##_chat-ui
+fix/AIPORT-##_cors-preflight
+docs/AIPORT-##_repo-readme-updates
+refactor/AIPORT-##_error-handling
+chore/AIPORT-##_ci-workflow-cleanup
 ```
 
 Guidelines:
 
-- Use lowercase letters.
+- Use UPPERCASE letters for Jira keys.
+- Use lowercase letters for description.
+- Use an underscore between the Jira key and description.
 - Use hyphens (`-`) between words.
 - Keep names concise but specific.
 - Match `type` with Conventional Commit categories when possible.
