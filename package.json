@@ -1,0 +1,27 @@
+{
+  "name": "ai-powered-portfolio",
+  "version": "1.0.0",
+  "description": "This repository contains a full-stack portfolio application with an AI chat experience.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afolkman/ai-powered-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/afolkman/ai-powered-portfolio/issues"
+  },
+  "homepage": "https://github.com/afolkman/ai-powered-portfolio#readme",
+  "devDependencies": {
+    "@commitlint/cli": "^21.2.2",
+    "@commitlint/config-conventional": "^21.2.2",
+    "husky": "^9.1.7"
+  }
+}
